@@ -3,7 +3,7 @@
 ### Feature Todo
 
 - Create merge cell support
-- Insert picture into excel cell support
+- ~~Insert picture into excel cell support~~
 - Add hyperlink support
 - Add comments for cell support
 - Set cell formula support
