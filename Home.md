@@ -4,9 +4,9 @@
 
 - Create merge cell support
 - ~~Insert picture into excel cell support~~
-- Add hyperlink support
+- ~~Add hyperlink support~~
 - Add comments for cell support
-- Set cell formula support
+- ~~Set cell formula support~~
 - ~~Set sheet name support~~
 - ~~Set column width support~~
 - Set text in cell and column align support
