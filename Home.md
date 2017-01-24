@@ -12,7 +12,7 @@
 - Set text in cell and column align support
 - Set cell border support
 - Set cell background color support
-- Set Sheet background image support
+- ~~Set Sheet background image support~~
 
 ### Optimization
 
