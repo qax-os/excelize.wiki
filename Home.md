@@ -10,7 +10,7 @@
 - ~~Set sheet name support~~
 - ~~Set column width support~~
 - Set text in cell and column align support
-- ~~~Set cell border support~~~
+- ~~Set cell border support~~
 - Set cell background color support
 - ~~Set Sheet background image support~~
 
