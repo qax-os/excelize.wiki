@@ -22,14 +22,14 @@ Improve performance, in order to ensure the compatibility of some complex patter
 
 ### Performance Figures
 
-The performance figures below show execution time and memory usage for worksheets of size `N` rows x `50` columns with a 50/50 mixture of strings and numbers. The figures are taken from an arbitrary, mid-range, machine (OS: macOS Sierra version 10.12.3, CPU: 3.4GHz Intel Core i5, RAM: 16 GB 1600 MHz DDR3, HDD: 1TB 7200RPM, Golang Version: 1.8, Commit: [de6e075](https://github.com/Luxurioust/excelize/tree/de6e075713069bd71243930756ae6f707babf44e)). Specific figures will vary from machine to machine but the trends should be the same.
+The performance figures below show execution time and memory usage for worksheets of size `N` rows x `50` columns with a 50/50 mixture of strings and numbers. The figures are taken from an arbitrary, mid-range, machine (OS: macOS Sierra version 10.12.3, CPU: 3.4GHz Intel Core i5, RAM: 16 GB 1600 MHz DDR3, HDD: 1TB 7200RPM, Golang Version: 1.8, Commit: [330c7a0](https://github.com/Luxurioust/excelize/tree/330c7a0925353c8458747b309ad94067beae1d34)). Specific figures will vary from machine to machine but the trends should be the same.
 
-Rows|Columns|Time (s)|Memory (MB)
----|---|---|---
-200|50|0.59|2.00
-400|50|2.03|2.79
-800|50|8.59|4.01
-1600|50|38.80|10.22
-3200|50|187.77|21.21
-6400|50|824.40|45.99
-12800|50|3959.68|83.12
+Rows|Columns|Time (s) - Preferentially Insert Columns|Time (s) - Preferentially Insert Rows|Memory (MB)
+---|---|---|---|---
+200|50|0.04|0.04|2.00
+400|50|0.08|0.33|2.79
+800|50|0.22|1.11|4.01
+1600|50|0.66|3.98|10.22
+3200|50|2.26|3.97|21.21
+6400|50|7.99|14.82|45.99
+12800|50|30.15|58.07|83.12
