@@ -24,7 +24,7 @@ Improve performance, in order to ensure the compatibility of some complex patter
 
 The performance figures below show execution time and memory usage for worksheets of size `N` rows x `50` columns with a 50/50 mixture of strings and numbers. The figures are taken from an arbitrary, mid-range, machine (OS: macOS Sierra version 10.12.3, CPU: 3.4GHz Intel Core i5, RAM: 16 GB 1600 MHz DDR3, HDD: 1TB 7200RPM, Golang Version: 1.8, Commit: [330c7a0](https://github.com/Luxurioust/excelize/tree/330c7a0925353c8458747b309ad94067beae1d34)). Specific figures will vary from machine to machine but the trends should be the same.
 
-Rows|Columns|Time (s) - Preferentially Insert Columns|Time (s) - Preferentially Insert Rows|Memory (MB)
+Rows|Columns|Time (s) - Preferentially Insert Rows|Time (s) - Preferentially Insert Columns|Memory (MB)
 ---|---|---|---|---
 200|50|0.04|0.04|2.00
 400|50|0.08|0.33|2.79
