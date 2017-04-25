@@ -2,6 +2,9 @@
 
 ### Feature Todo
 
+- Pivot Table support
+- VBA Script support
+- Complex chart style support
 - ~~Create merge cell support~~
 - ~~Insert picture into excel cell support~~
 - ~~Add hyperlink support~~
