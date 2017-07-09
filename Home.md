@@ -2,20 +2,13 @@
 
 ### Feature Todo
 
-- Pivot Table support
+- Formula calculation engine (issue #65)
+- Remove rows and columns (issue #77)
+- Conditional formatting support (issue #75)
+- Pivot Table support (issue #40)
+- Set multiline texts to cells support (issue #69)
 - VBA Script support
 - Complex chart style support
-- ~~Create merge cell support~~
-- ~~Insert picture into excel cell support~~
-- ~~Add hyperlink support~~
-- ~~Add comments for cell support~~
-- ~~Set cell formula support~~
-- ~~Set sheet name support~~
-- ~~Set column width support~~
-- ~~Set text in cell and column align support~~
-- ~~Set cell border support~~
-- ~~Set cell background color support~~
-- ~~Set Sheet background image support~~
 
 ### Optimization
 
