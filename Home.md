@@ -9,6 +9,7 @@
 - Set multiline texts to cells support (issue #69)
 - VBA Script support
 - Complex chart style support
+- Unit test assert equal with result
 
 ### Optimization
 
