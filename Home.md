@@ -7,6 +7,7 @@
 - Conditional formatting support (issue #75)
 - Pivot Table support (issue #40)
 - Set multiline texts to cells support (issue #69)
+- Data validation support
 - VBA Script support
 - Complex chart style support
 - Unit test assert equal with result
