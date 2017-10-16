@@ -20,14 +20,14 @@ Improve performance, in order to ensure the compatibility of some complex patter
 
 ### Performance Figures
 
-The performance figures below show execution time and memory usage for worksheets of size `N` rows x `50` columns with a 50/50 mixture of strings and numbers. The figures are taken from an arbitrary, mid-range, machine (OS: macOS Sierra version 10.12.6, CPU: 3.4GHz Intel Core i5, RAM: 16 GB 1600 MHz DDR3, HDD: 1TB 7200RPM, Golang Version: 1.8.3, Commit: [961996a](https://github.com/360EntSecGroup-Skylar/excelize/tree/961996a8132eda8671d2de45fe21bfeb43866752)). Specific figures will vary from machine to machine but the trends should be the same.
+The performance figures below show execution time and memory usage for worksheets of size `N` rows x `50` columns with a 50/50 mixture of strings and numbers. The figures are taken from an arbitrary, mid-range, machine (OS: macOS Sierra version 10.13, CPU: 3.4GHz Intel Core i5, RAM: 16 GB 1600 MHz DDR3, HDD: 1TB 7200RPM, Golang Version: go1.9 darwin/amd64, Commit: [9b5b74d](https://github.com/360EntSecGroup-Skylar/excelize/tree/9b5b74d4801f60daa580fd282ff9fa058bb03385)). Specific figures will vary from machine to machine but the trends should be the same.
 
-Rows|Columns|Time (s) - Preferentially Insert Rows|Time (s) - Preferentially Insert Columns|Memory (MB)
+Rows|Columns|Time (s) - Preferentially Insert Rows|Time (s) - Preferentially Insert Columns|Memory (KB)
 ---|---|---|---|---
-200|50|0.22|0.23|7.8
-400|50|0.49|0.50|13.5
-800|50|1.02|1.09|22.2
-1600|50|2.25|2.45|42.9
-3200|50|5.30|6.58|83.0
-6400|50|13.34|18.98|178.9
-12800|50|37.32|57.83|362.3
+200|50|0.04|0.04|1960
+400|50|0.07|0.08|1973
+800|50|0.13|0.14|1988
+1600|50|0.28|0.42|5716
+3200|50|0.72|1.25|5916
+6400|50|2.29|4.16|5916
+12800|50|7.99|14.50|5936
