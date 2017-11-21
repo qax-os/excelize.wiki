@@ -11,6 +11,7 @@
 - VBA Script support
 - Complex chart style support
 - Unit test assert equal with result
+- Object Linking and Embedding (OLE) format support (#44)
 
 ### Optimization
 
