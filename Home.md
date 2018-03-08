@@ -4,18 +4,19 @@
 
 - Formula calculation engine (issue #65)
 - Remove rows and columns (issue #77)
+- Insert a row with a slice helper (issue #96 & #194)
 - Conditional formatting support (issue #75)
 - Pivot Table support (issue #40)
 - Set multiline texts to cells support (issue #69)
 - Data validation support
 - VBA Script support
 - Complex chart style support
-- Unit test assert equal with result
+- Unit test assert equal with the result
 - Object Linking and Embedding (OLE) format support (#44)
 
 ### Optimization
 
-Improve performance, in order to ensure the compatibility of some complex patterns currently(charts, table, formula, pivot and etc.), Excelize do a lot of checks, that will be impacted on performance, generates large files will be very slow. To resolve this problem, I think can be added a fast mode, in fast mode will skip some compatibility check step, and user should be known just operate on simple XLSX when use Excelize in this mode. If you have some suggestions and questions, welcome to talk to me.
+Improve performance, in order to ensure the compatibility of some complex patterns currently(charts, table, formula, pivot and etc.), Excelize does a lot of checks, that will be impacted on performance, generates large files will be very slow. To resolve this problem, I think can be added a fast mode, in fast mode will skip some compatibility check step, and the user should be known just operate on simple XLSX when using Excelize in this mode. If you have some suggestions and questions, welcome to talk to me.
 
 ## Working with Memory and Performance
 
