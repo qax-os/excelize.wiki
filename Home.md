@@ -9,7 +9,6 @@
 - Encryption support (issue #199)
 - Pivot Table support (issue #40)
 - Set multiline texts to cells support (issue #69)
-- Data validation support
 - VBA Script support
 - Complex chart style support
 - Unit test assert equal with the result
