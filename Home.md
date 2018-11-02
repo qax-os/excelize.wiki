@@ -13,6 +13,7 @@
 - Complex chart style support
 - Unit test assert equal with the result
 - Object Linking and Embedding (OLE) format support (#44)
+- Protect Sheet support (#273)
 
 ### Optimization
 
