@@ -3,9 +3,8 @@
 ### Feature Todo
 
 - Formula calculation engine (issue #65)
-- Remove rows and columns (issue #77)
-- Insert a row with a slice helper (issue #96 & #194)
-- Conditional formatting support (issue #75)
+- Remove rows and columns (just initialized issue #77)
+- Conditional formatting support (just initialized issue #75)
 - Encryption support (issue #199)
 - Pivot Table support (issue #40)
 - Set multiline texts to cells support (issue #69)
