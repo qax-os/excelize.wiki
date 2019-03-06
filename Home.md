@@ -13,6 +13,7 @@
 - Unit test assert equal with the result
 - Object Linking and Embedding (OLE) format support (#44)
 - Set Accounting number format currently (#189)
+- Remove Data Validation support (#348)
 
 ### Optimization
 
