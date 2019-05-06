@@ -1,1 +1,0 @@
-![Performance comparison of similar libs](https://gitee.com/uploads/images/2019/0506/134349_cb0c5edc_336552.png)
