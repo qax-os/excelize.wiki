@@ -6,7 +6,7 @@
 - Remove rows and columns (just initialized issue #77)
 - Conditional formatting support (just initialized issue #75)
 - Encryption support (issue #199)
-- Pivot Table support (issue #40)
+- Pivot Chart support
 - Set multiline texts to cells support (issue #69)
 - VBA Script support
 - Complex chart style support
