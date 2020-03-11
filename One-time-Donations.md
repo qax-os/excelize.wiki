@@ -9,3 +9,23 @@ If you are an individual user and have enjoyed the productivity of using Exceliz
 **Liberapay:** [liberapay.com/xuri/donate](https://liberapay.com/xuri/donate)
 
 <a href="https://www.paypal.me/xuri" title="Sponsor Excelize Development" target="_blank"><img width="710" src="https://xuri.me/excelize/zh-hans/images/donate@2x.png" alt="Sponsor Excelize Development"></a>
+
+## Thanks
+
+We are extremely grateful to all of the businesses and users who have donated:
+
+##### FEBRUARY 2020
+
+<img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="34"> <span class="name">GZLHZ</span></li>
+
+##### JANUARY 2020
+
+<img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="34"> <span class="name">ctf20007</span></li>
+
+##### NOVEMBER 2019
+
+<img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="34"> <span class="name">frans</span></li>
+
+##### JANUARY 2018
+
+<img src="https://xuri.me/apps/country-flags/au.svg" alt="Australia" title="Australia" width="34"> <span class="name">Lam David</span></li>
