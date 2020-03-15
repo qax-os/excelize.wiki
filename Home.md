@@ -10,7 +10,6 @@
 - Complex chart style support
 - Object Linking and Embedding (OLE) format support (#44)
 - Set Accounting number format currently (#189)
-- Remove Data Validation support (#348)
 - Diagrams (SmartArt Graphic)
 - Pivot Chart support
 
