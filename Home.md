@@ -3,20 +3,13 @@
 ### Feature Todo
 
 - Formula calculation engine (issue #65)
-- Remove rows and columns (just initialized issue #77)
 - Conditional formatting support (just initialized issue #75)
 - Encryption support (issue #199)
-- Set multiline texts to cells support (issue #69)
 - Complex chart style support
 - Object Linking and Embedding (OLE) format support (#44)
 - Set Accounting number format currently (#189)
 - Diagrams (SmartArt Graphic)
 - Pivot Chart support
-
-### Optimization
-
-Improve performance, in order to ensure the compatibility of some complex patterns currently(charts, table, formula, pivot and etc.), Excelize does a lot of checks, that will be impacted on performance, generates large files will be very slow. To resolve this problem, I think can be added a fast mode, in fast mode will skip some compatibility check step, and the user should be known just operate on simple XLSX when using Excelize in this mode. If you have some suggestions and questions, welcome to talk to me.
-
 ## Working with Memory and Performance
 
 ### Performance Figures
