@@ -10,6 +10,8 @@
 - Set Accounting number format currently (#189)
 - Diagrams (SmartArt Graphic)
 - Pivot Chart support
+- Setting formula for cell in streaming API
+
 ## Working with Memory and Performance
 
 ### Performance Figures
