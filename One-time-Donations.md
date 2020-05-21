@@ -20,6 +20,8 @@ We are extremely grateful to all of the businesses and users who have donated:
 
 <img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="34"> <span class="name">GZLHZ</span></li>
 
+<img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="34"> <span class="name"> lollipopss</span></li>
+
 ##### MARCH 2020
 
 <img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="34"> <span class="name">丁中原</span></li>
