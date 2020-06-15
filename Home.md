@@ -11,6 +11,8 @@
 - Diagrams (SmartArt Graphic)
 - Pivot Chart support
 - Setting formula for cell in streaming API
+- Add AutoFilter in streaming API
+- Support SetColWidth in streaming API
 
 ## Working with Memory and Performance
 
