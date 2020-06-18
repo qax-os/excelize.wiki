@@ -18,32 +18,32 @@ We are extremely grateful to all of the businesses and users who have donated:
 
 ##### JUNE 2020
 
-<img src="https://xuri.me/apps/country-flags/jp.svg" alt="Japan" title="Japan" width="34"> <span class="name">剛己 峯</span></li>
+<kbd><img src="https://xuri.me/apps/country-flags/jp.svg" alt="Japan" style="box-shadow: 0 1px 4px rgba(0,0,0,0.2); vertical-align: middle; margin: 0 6px 0 0;" title="Japan" width="25"></kbd> <span class="name">剛己 峯</span>
 
-<img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="34"> <span class="name">官余棚</span></li>
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">官余棚</span>
 
 ##### MAY 2020
 
-<img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="34"> <span class="name">GZLHZ</span></li>
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">GZLHZ</span>
 
-<img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="34"> <span class="name"> lollipopss</span></li>
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name"> lollipopss</span>
 
 ##### MARCH 2020
 
-<img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="34"> <span class="name">丁中原</span></li>
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">丁中原</span>
 
 ##### FEBRUARY 2020
 
-<img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="34"> <span class="name">GZLHZ</span></li>
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">GZLHZ</span>
 
 ##### JANUARY 2020
 
-<img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="34"> <span class="name">ctf20007</span></li>
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">ctf20007</span>
 
 ##### NOVEMBER 2019
 
-<img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="34"> <span class="name">frans</span></li>
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">frans</span>
 
 ##### JANUARY 2018
 
-<img src="https://xuri.me/apps/country-flags/au.svg" alt="Australia" title="Australia" width="34"> <span class="name">Lam David</span></li>
+<kbd><img src="https://xuri.me/apps/country-flags/au.svg" alt="Australia" title="Australia" width="25"></kbd> <span class="name">Lam David</span>
