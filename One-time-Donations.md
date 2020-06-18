@@ -18,6 +18,8 @@ We are extremely grateful to all of the businesses and users who have donated:
 
 ##### JUNE 2020
 
+<img src="https://xuri.me/apps/country-flags/jp.svg" alt="Japan" title="Japan" width="34"> <span class="name">剛己 峯</span></li>
+
 <img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="34"> <span class="name">官余棚</span></li>
 
 ##### MAY 2020
