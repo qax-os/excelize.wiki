@@ -20,6 +20,7 @@ We are extremely grateful to all of the businesses and users who have donated:
 
 <kbd><img src="https://xuri.me/apps/country-flags/jp.svg" alt="Japan" style="box-shadow: 0 1px 4px rgba(0,0,0,0.2); vertical-align: middle; margin: 0 6px 0 0;" title="Japan" width="25"></kbd> <span class="name">剛己 峯</span>
 
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">huangwang0621 </span>
 <kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">官余棚</span>
 
 ##### MAY 2020
