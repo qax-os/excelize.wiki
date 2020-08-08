@@ -2,7 +2,7 @@
 
 ### Feature Todo
 
-- Formula calculation engine (issue #65)
+- WIP - Formula calculation engine (issue #65)
 - Conditional formatting support (just initialized issue #75)
 - Encryption support (issue #199)
 - Complex chart style support
@@ -13,6 +13,8 @@
 - Setting formula for cell in streaming API
 - Add AutoFilter in streaming API
 - Support SetColWidth in streaming API
+- Change table range
+- Delete a table of the worksheet
 
 ## Working with Memory and Performance
 
