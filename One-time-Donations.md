@@ -20,6 +20,8 @@ We are extremely grateful to all of the businesses and users who have donated:
 
 <kbd><img src="https://xuri.me/apps/country-flags/earth.svg" alt="Unknown Country" style="box-shadow: 0 1px 4px rgba(0,0,0,0.2); vertical-align: middle; margin: 0 6px 0 0;" title="Unknown Country" width="25"></kbd> <span class="name">Wayne Choi</span>
 
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">i]q0a.L4~${hID</span>
+
 ##### NOVEMBER 2020
 
 <kbd><img src="https://xuri.me/apps/country-flags/sg.svg" alt="Singapore" style="box-shadow: 0 1px 4px rgba(0,0,0,0.2); vertical-align: middle; margin: 0 6px 0 0;" title="Singapore" width="25"></kbd> <span class="name">Wei Boon Ng</span>
