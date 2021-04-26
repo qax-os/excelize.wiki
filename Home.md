@@ -15,6 +15,7 @@
 - Support SetColWidth in streaming API
 - Change table range
 - Delete a table of the worksheet
+- Read data validation and conditional format (#827)
 
 ## Working with Memory and Performance
 
