@@ -16,6 +16,7 @@
 - Change table range
 - Delete a table of the worksheet
 - Read data validation and conditional format (#827)
+- Delete comment (#849)
 
 ## Working with Memory and Performance
 
