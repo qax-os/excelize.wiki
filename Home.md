@@ -9,7 +9,8 @@
 - Object Linking and Embedding (OLE) format support (#44)
 - Set Accounting number format currently (#189)
 - Diagrams (SmartArt Graphic)
-- Pivot Chart support
+- Get Pivot Table support
+- Create Pivot Chart support
 - Setting formula for cell in streaming API
 - Add AutoFilter in streaming API
 - Support SetColWidth in streaming API
