@@ -18,6 +18,7 @@
 - Delete a table of the worksheet
 - Read data validation and conditional format (#827)
 - Delete comment (#849)
+- Set row height by stream writer (#882)
 
 ## Working with Memory and Performance
 
