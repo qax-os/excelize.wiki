@@ -16,6 +16,10 @@ If you are an individual user and have enjoyed the productivity of using Exceliz
 
 We are extremely grateful to all of the businesses and users who have donated:
 
+##### AUGUST 2021
+
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">C|亮</span>
+
 ##### MARCH 2021
 
 <kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">*江</span>
