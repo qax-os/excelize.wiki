@@ -11,9 +11,8 @@
 - Diagrams (SmartArt Graphic)
 - Get Pivot Table support
 - Create Pivot Chart support
-- Setting formula for cell in streaming API
 - Add AutoFilter in streaming API
-- Support SetColWidth in streaming API
+- Support SetCellHyperlink in streaming API (#982)
 - Change table range
 - Delete a table of the worksheet
 - Read data validation and conditional format (#827)
