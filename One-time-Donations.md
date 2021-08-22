@@ -20,6 +20,10 @@ We are extremely grateful to all of the businesses and users who have donated:
 
 <kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">C|亮</span>
 
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">*为</span>
+
+<kbd><img src="https://xuri.me/apps/country-flags/us.svg" alt="United States" title="United States" width="25"></kbd> <span class="name">Paul blindet</span>
+
 ##### MARCH 2021
 
 <kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">*江</span>
