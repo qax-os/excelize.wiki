@@ -18,6 +18,8 @@ We are extremely grateful to all of the businesses and users who have donated:
 
 ##### NOVEMBER 2021
 
+<kbd><img src="https://xuri.me/apps/country-flags/rs.svg" alt="Serbia" title="Serbia" width="25"></kbd> <span class="name">Vladimir Kanazir</span>
+
 <kbd><img src="https://xuri.me/apps/country-flags/us.svg" alt="United States" title="United States" width="25"></kbd> <span class="name">Paul blindet</span>
 
 ##### OCTOBER 2021
