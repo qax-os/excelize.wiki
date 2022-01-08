@@ -17,7 +17,7 @@
 - Delete a table of the worksheet
 - Read data validation and conditional format (#827)
 - Delete comment (#849)
-- SetCellStyle support append or merge style with existing styles when
+- SetCellStyle support append or merge style with existing styles
 - Support get images list of the worksheet
 
 ## Working with Memory and Performance
