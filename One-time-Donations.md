@@ -18,6 +18,8 @@ We are extremely grateful to all of the businesses and users who have donated:
 
 ##### JANURAY 2022
 
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">**夫</span>
+
 <kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">thinkpore</span>
 
 ##### NOVEMBER 2021
