@@ -14,6 +14,9 @@ If you are an individual user and have enjoyed the productivity of using Exceliz
 
 We are extremely grateful to all of the businesses and users who have donated:
 
+##### APRIL 2022
+
+<kbd><img src="https://xuri.me/apps/country-flags/au.svg" alt="Australia" title="Australia" width="25"></kbd> <span class="name">Angus Keatinge</span>
 ##### MARCH 2022
 
 <kbd><img src="https://xuri.me/apps/country-flags/au.svg" alt="Australia" title="Australia" width="25"></kbd> <span class="name">Angus Keatinge</span>
