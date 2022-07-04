@@ -16,6 +16,8 @@ We are extremely grateful to all of the businesses and users who have donated:
 
 ##### JULY 2022
 
+<kbd><img src="https://xuri.me/apps/country-flags/earth.svg" alt="Unknown Country" title="Unknown Country" width="25"></kbd> <span class="name">Ma Teng</span>
+
 <kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">zhangzitao</span>
 
 ##### JUNE 2022
