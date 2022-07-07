@@ -6,6 +6,8 @@ If you are an individual user and have enjoyed the productivity of using Exceliz
 
 **Ko-fi:** [ko-fi.com/xurime](https://ko-fi.com/xurime)
 
+**PeachPay:** [peachpay.me/xuri](https://www.peachpay.me/xuri)
+
 **Liberapay:** [liberapay.com/xuri/donate](https://liberapay.com/xuri/donate)
 
 <a href="https://www.paypal.me/xuri" title="Sponsor Excelize Development" target="_blank"><img width="710" src="https://xuri.me/excelize/zh-hans/images/donate@2x.png" alt="Sponsor Excelize Development"></a>
