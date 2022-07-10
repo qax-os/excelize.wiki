@@ -24,21 +24,21 @@ We are extremely grateful to all of the businesses and users who have donated:
 
 ##### JUNE 2022
 
-<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">*者</span>
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">\*者</span>
 
-<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">*山</span>
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">\*山</span>
 
 ##### MAY 2022
 
-<kbd><img src="https://xuri.me/apps/country-flags/earth.svg" alt="Unknown Country" title="Unknown Country" width="25"></kbd> <span class="name">F*x</span>
+<kbd><img src="https://xuri.me/apps/country-flags/earth.svg" alt="Unknown Country" title="Unknown Country" width="25"></kbd> <span class="name">F\*x</span>
 
 ##### APRIL 2022
 
 <kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="Australia" width="25"></kbd> <span class="name">林俊宏</span>
 
-<kbd><img src="https://xuri.me/apps/country-flags/jp.svg" alt="Japan" title="Japan" width="25"></kbd> <span class="name">HARADA​TETSUYA</span>
+<kbd><img src="https://xuri.me/apps/country-flags/jp.svg" alt="Japan" title="Japan" width="25"></kbd> <span class="name">HARADATETSUYA</span>
 
-<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="Australia" width="25"></kbd> <span class="name">宋*1</span>
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="Australia" width="25"></kbd> <span class="name">宋\*1</span>
 
 ##### MARCH 2022
 
@@ -50,7 +50,7 @@ We are extremely grateful to all of the businesses and users who have donated:
 
 ##### JANURAY 2022
 
-<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">**夫</span>
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">\*\*夫</span>
 
 <kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">thinkpore</span>
 
@@ -62,7 +62,7 @@ We are extremely grateful to all of the businesses and users who have donated:
 
 ##### OCTOBER 2021
 
-<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">*凯</span>
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">\*凯</span>
 
 ##### AUGUST 2021
 
@@ -74,13 +74,13 @@ We are extremely grateful to all of the businesses and users who have donated:
 
 ##### MARCH 2021
 
-<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">*江</span>
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">\*江</span>
 
 ##### FEBRUARY 2021
 
 <kbd><img src="https://xuri.me/apps/country-flags/earth.svg" alt="Unknown Country" title="Unknown Country" width="25"></kbd> <span class="name">Wayne Choi</span>
 
-<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">i]q0a.L4~${hID</span>
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">i]q0a.L4\~${hID</span>
 
 ##### NOVEMBER 2020
 
