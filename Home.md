@@ -4,7 +4,6 @@
 
 - WIP - Formula calculation engine (issue #65)
 - Conditional formatting support (just initialized issue #75)
-- Encryption support (issue #199)
 - Complex chart style support
 - Object Linking and Embedding (OLE) format support (#44)
 - Set Accounting number format currently (#189)
@@ -15,8 +14,6 @@
 - Support SetCellHyperlink in streaming API (#982)
 - Change table range
 - Delete a table of the worksheet
-- Read data validation and conditional format (#827)
-- Delete comment (#849)
 - SetCellStyle support append or merge style with existing styles
 - Support get images list of the worksheet
 
