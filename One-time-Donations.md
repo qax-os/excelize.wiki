@@ -20,6 +20,8 @@ We are extremely grateful to all of the businesses and users who have donated:
 
 <kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">林俊宏</span>
 
+<kbd><img src="https://xuri.me/apps/country-flags/earth.svg" alt="Unknown Country" title="Unknown Country" width="25"></kbd> <span class="name">Coad Nathan</span>
+
 ##### DECEMBER 2022
 
 <kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">*记</span>
