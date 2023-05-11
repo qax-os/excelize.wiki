@@ -6,7 +6,7 @@ If you are an individual user and have enjoyed the productivity of using Exceliz
 
 **Ko-fi:** [ko-fi.com/xurime](https://ko-fi.com/xurime)
 
-**PeachPay:** [peachpay.me/xuri](https://www.peachpay.me/xuri)
+**CheckYa:** [checkya.com/xuri](https://checkya.com/xuri)
 
 **Liberapay:** [liberapay.com/xuri/donate](https://liberapay.com/xuri/donate)
 
