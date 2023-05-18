@@ -16,6 +16,10 @@ If you are an individual user and have enjoyed the productivity of using Exceliz
 
 We are extremely grateful to all of the businesses and users who have donated:
 
+##### MAY 2023
+
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">林俊宏</span>
+
 ##### APRIL 2023
 
 <kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">ⅠⅨⅨⅠ</span>
