@@ -3,18 +3,14 @@
 ### Feature Todo
 
 - WIP - Formula calculation engine (issue #65)
-- Conditional formatting support (just initialized issue #75)
 - Complex chart style support
 - Object Linking and Embedding (OLE) format support (#44)
-- Set Accounting number format currently (#189)
 - Diagrams (SmartArt Graphic)
-- Get Pivot Table support
-- Create Pivot Chart support
+- Get pivot table support
+- Create pivot chart support
+- Add slicers support
 - Add AutoFilter in streaming API
-- Support SetCellHyperlink in streaming API (#982)
-- Change table range
-- Delete a table of the worksheet
-- SetCellStyle support append or merge style with existing styles
+- Support `SetCellHyperlink` in streaming API (#982)
 - Support get images list of the worksheet
 
 ## Working with Memory and Performance
