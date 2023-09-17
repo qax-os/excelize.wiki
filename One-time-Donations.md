@@ -1,5 +1,7 @@
 If you are an individual user and have enjoyed the productivity of using Excelize, consider donating as a sign of appreciation - like buying me coffee once in a while.
 
+**GitHub Sponsors:** [github.com/sponsors/xuri](https://github.com/sponsors/xuri)
+
 **Bitcoin Address:** `15k9CoJ1PB9hRvahocyi7FkcUXbQeKDEWC`
 
 **Patreon:** [patreon.com/xuri](https://patreon.com/xuri)
