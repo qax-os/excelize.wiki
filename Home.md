@@ -9,7 +9,6 @@
 - Create pivot chart support
 - Get table slicer and pivot table slicer support
 - Delete table slicer and pivot table slicer support
-- Delete pivot table support
 - Add AutoFilter in streaming API
 - Support `SetCellHyperlink` in streaming API (#982)
 - Support get images list of the worksheet
