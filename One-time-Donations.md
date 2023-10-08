@@ -18,6 +18,10 @@ If you are an individual user and have enjoyed the productivity of using Exceliz
 
 We are extremely grateful to all of the businesses and users who have donated:
 
+#### OCTOBER 2023
+
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="France" title="France" width="25"></kbd> <span class="name">中国互联网发展基金会</span>
+
 #### SEPTEMBER 2023
 
 <kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="France" title="France" width="25"></kbd> <span class="name">建晖</span>
