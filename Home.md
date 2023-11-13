@@ -3,6 +3,8 @@
 ### Feature Todo
 
 - WIP - Formula calculation engine (issue #65)
+- Dynamic array formulas support
+- Legacy CSE array formulas support
 - Complex chart style support
 - Object Linking and Embedding (OLE) format support (#44)
 - Diagrams (SmartArt Graphic)
