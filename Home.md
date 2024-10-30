@@ -9,11 +9,11 @@
 - Object Linking and Embedding (OLE) format support (#44)
 - Diagrams (SmartArt Graphic)
 - Create pivot chart support
-- WIP - Get table slicer and pivot table slicer support (#1943)
-- WIP - Delete table slicer and pivot table slicer support (#1943)
 - Add AutoFilter in streaming API
 - Support `SetCellHyperlink` in streaming API (#982)
 - Support get images list of the worksheet
+- Support create stock charts
+- Get charts support (#2016)
 
 ## Working with Memory and Performance
 
