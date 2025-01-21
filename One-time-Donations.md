@@ -20,6 +20,8 @@ We are extremely grateful to all of the businesses and users who have donated:
 
 ##### JANUARY 2025
 
+<kbd><img src="https://xuri.me/apps/country-flags/co.svg" alt="Colombia" title="Colombia" width="25"></kbd> <span class="name">Luigi Salcedo Espriella</span>
+
 <kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">*斌</span>
 
 ##### DECEMBER 2024
