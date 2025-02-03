@@ -6,10 +6,10 @@ Below, there are some project ideas to serve as start what could be done within 
 
 ### Links
 
-* GSoC timeline
+* [GSoC timeline](https://developers.google.com/open-source/gsoc/timeline)
 	* latest proposal deadline: April, 8th, 18:00 UTC
 	* coding until: August, 25th, 18:00 UTC (can be extended under conditions)
-* GSoC stipends: starting at 750 USD, depending on the country.
+* [GSoC stipends](https://developers.google.com/open-source/gsoc/help/student-stipends): starting at 750 USD, depending on the country.
 
 (All summarized information is tentative. The definitive information is on the linked pages)
 
@@ -39,7 +39,7 @@ Excelize offers extensive charting capabilities, supporting 56 different types c
 #### Expected outcome
 
 * Made Excelize's `AddChart` and `AddChartSheet` function support to create 4 kinds of stock chart
-* Create a pull request on the GitHub with high code quility, the unit tests coverage should be 100%
+* Create a pull request on the GitHub with high quality code, the unit tests coverage should be 100%
 
 #### Skills required
 
