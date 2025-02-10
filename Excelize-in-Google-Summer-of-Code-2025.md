@@ -52,4 +52,4 @@ Excelize offers extensive charting capabilities, supporting 56 different types c
 
 #### Project size
 
-175h (medium)
+350h (large)
