@@ -1,6 +1,6 @@
 If you are an individual user and have enjoyed the productivity of using Excelize, consider donating as a sign of appreciation - like buying me coffee once in a while.
 
-**GitHub Sponsors:** [github.com/sponsors/xuri](https://github.com/sponsors/xuri)
+<a href="https://github.com/sponsors/xuri" title="GitHub Sponsor" target="_blank"><img width="170" src="https://xuri.me/excelize/images/github_sponsor@2x.png" alt="GitHub Sponsor"></a>
 
 **Bitcoin Address:** `15k9CoJ1PB9hRvahocyi7FkcUXbQeKDEWC`
 
@@ -12,7 +12,7 @@ If you are an individual user and have enjoyed the productivity of using Exceliz
 
 **Liberapay:** [liberapay.com/xuri/donate](https://liberapay.com/xuri/donate)
 
-<a href="https://www.paypal.me/xuri" title="Sponsor Excelize Development" target="_blank"><img width="710" src="https://xuri.me/excelize/zh-hans/images/donate@2x.png" alt="Sponsor Excelize Development"></a>
+<a href="https://www.paypal.me/xuri" title="Sponsor Excelize Development" target="_blank"><img width="605" src="https://xuri.me/excelize/zh-hans/images/donate@2x.png" alt="Sponsor Excelize Development"></a>
 
 ## Thanks
 
