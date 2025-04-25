@@ -10,9 +10,9 @@
 - Diagrams (SmartArt Graphic)
 - Create pivot chart support
 - Add AutoFilter in streaming API
-- Support `SetCellHyperlink` in streaming API (#982)
-- Support get images list of the worksheet
 - Support create stock charts
+- Support `SetCellHyperlink` in streaming API (#982)
+- Support `AddPicture` in streaming API (#1194)
 - Get charts support (#2016)
 
 ## Working with Memory and Performance
