@@ -18,6 +18,10 @@ If you are an individual user and have enjoyed the productivity of using Exceliz
 
 We are extremely grateful to all of the businesses and users who have donated:
 
+##### AUGUST 2025
+
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="France" title="France" width="25"></kbd> <span class="name">**军</span>
+
 ##### JANUARY 2025
 
 <kbd><img src="https://xuri.me/apps/country-flags/co.svg" alt="Colombia" title="Colombia" width="25"></kbd> <span class="name">Luigi Salcedo Espriella</span>
