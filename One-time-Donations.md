@@ -22,6 +22,8 @@ We are extremely grateful to all of the businesses and users who have donated:
 
 <kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">@kuaijishi</span>
 
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">cuteLittleDevil</span>
+
 ##### AUGUST 2025
 
 <kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="France" title="France" width="25"></kbd> <span class="name">**军</span>
