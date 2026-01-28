@@ -20,6 +20,8 @@ We are extremely grateful to all of the businesses and users who have donated:
 
 ##### JANUARY 2026
 
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">北京大数据先进技术研究院 (Advanced Institute of Big Data, Beijing, AIBD)</span>
+
 <kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">@kuaijishi</span>
 
 ##### NOVEMBER 2025
