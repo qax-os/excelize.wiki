@@ -18,6 +18,11 @@ If you are an individual user and have enjoyed the productivity of using Exceliz
 
 We are extremely grateful to all of the businesses and users who have donated:
 
+
+##### APRIL 2026
+
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">@kuaijishi</span>
+
 ##### JANUARY 2026
 
 <kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">北京大数据先进技术研究院 (Advanced Institute of Big Data, Beijing, AIBD)</span>
