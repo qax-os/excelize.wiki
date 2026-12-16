@@ -20,7 +20,9 @@ We are extremely grateful to all of the businesses and users who have donated:
 
 ##### DECEMBER
 
-<kbd><img src="https://xuri.me/apps/country-flags/de.svg" alt="German" title="German" width="25"></kbd> <span class="name">Spende CPB Software (Germany) GmbH (WMACCESS) / Gerlach Michael</span>
+<kbd><img src="https://xuri.me/apps/country-flags/de.svg" alt="Germany" title="Germany" width="25"></kbd> <span class="name">Spende CPB Software (Germany) GmbH (WMACCESS) / Gerlach Michael</span>
+
+<kbd><img src="https://xuri.me/apps/country-flags/cn.svg" alt="China" title="China" width="25"></kbd> <span class="name">中国光华科技基金会青年开源基金</span>
 
 ##### OCTOBER 2026
 
