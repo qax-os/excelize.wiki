@@ -18,7 +18,7 @@ If you are an individual user and have enjoyed the productivity of using Exceliz
 
 We are extremely grateful to all of the businesses and users who have donated:
 
-##### DECEMBER
+##### DECEMBER 2026
 
 <kbd><img src="https://xuri.me/apps/country-flags/de.svg" alt="Germany" title="Germany" width="25"></kbd> <span class="name">Spende CPB Software (Germany) GmbH (WMACCESS) / Gerlach Michael</span>
 
